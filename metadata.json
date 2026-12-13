@@ -1,0 +1,6 @@
+{
+  "name": "SE7EN COFFEE — A Coffee House",
+  "description": "Single-page café menu and ordering experience for SE7EN COFFEE featuring Hot Drinks, Fast Food, bilingual Amharic/English display, and standalone HTML/CSS/JS export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

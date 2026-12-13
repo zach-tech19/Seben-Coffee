@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Ethiopic", system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", "Noto Sans Ethiopic", Georgia, serif;
+}
+
+@layer base {
+  html {
+    background-color: #0b0705;
+    color: #faf5ee;
+    font-family: var(--font-sans);
+  }
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #fbe19c 0%, #e4a946 48%, #b67622 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(90deg, #c6842c 0%, #e7b154 45%, #f5ce7c 100%);
+}
+
+.espresso-radial-bg {
+  background:
+    radial-gradient(60% 45% at 78% 12%, rgba(212, 148, 58, 0.14) 0%, rgba(212, 148, 58, 0) 70%),
+    radial-gradient(50% 40% at 15% 40%, rgba(168, 106, 30, 0.08) 0%, rgba(168, 106, 30, 0) 70%),
+    #0b0705;
+}
+
+@keyframes steamFloat {
+  0% {
+    transform: translateY(4px) scaleX(1);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.45;
+  }
+  70% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translateY(-22px) scaleX(1.08);
+    opacity: 0;
+  }
+}
+
+.animate-steam-1 {
+  animation: steamFloat 4.2s ease-in-out infinite;
+}
+
+.animate-steam-2 {
+  animation: steamFloat 4.8s ease-in-out 1.4s infinite;
+}
+
+.animate-steam-3 {
+  animation: steamFloat 5.2s ease-in-out 2.6s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-steam-1,
+  .animate-steam-2,
+  .animate-steam-3 {
+    animation: none;
+    opacity: 0.3;
+  }
+}
+
